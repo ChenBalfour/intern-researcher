@@ -11,9 +11,11 @@ const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
 const clean = s => s.replace(/[ \t]+/g, ' ').replace(/\n+/g, '\n').trim();
 const gate = /请先登录后|登录后(才可|方可|可见|可查看)|请完成下方验证|请完成安全验证|网络环境存在风险|访问过于频繁|安全校验|滑动滑块|请拖动滑块/;
 async function browser() {
-  const {
-    chromium
-  } = require('playwright');
+  // Prefer the skill's own dependency, then look beside a bundled Node runtime.
+  const location = require.resolve('playwright', {
+    paths: [__dirname, path.dirname(process.execPath)]
+  });
+  const { chromium } = require(location);
   return chromium.launch(process.env.INTERN_BROWSER === 'chromium' ? {
     headless: true
   } : {
