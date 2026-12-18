@@ -1,0 +1,13 @@
+{
+  "name": "intern-researcher",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "On-demand internship research from company career sites",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright": "^1.56.1"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "实习researcher"
+  short_description: "先选择方向、公司和城市，再追踪招聘官网的实习新岗与投递记录"
+  default_prompt: "请用 $intern-researcher 帮我找实习。第一次先问我的方向、想看的公司和城市，再按偏好查官网，给我表格。"

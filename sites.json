@@ -1,0 +1,107 @@
+[
+  {
+    "key": "ks",
+    "company": "快手",
+    "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/trainee/?workLocationCode=domestic&pageNum=1"
+  },
+  {
+    "key": "bd",
+    "company": "百度",
+    "url": "https://talent.baidu.com/jobs/list?recruitType=INTERN"
+  },
+  {
+    "key": "tx",
+    "company": "腾讯",
+    "url": "https://join.qq.com/"
+  },
+  {
+    "key": "ant",
+    "company": "蚂蚁",
+    "url": "https://talent.antgroup.com/campus"
+  },
+  {
+    "key": "red",
+    "company": "小红书",
+    "url": "https://job.xiaohongshu.com/campus"
+  },
+  {
+    "key": "bdance",
+    "company": "字节跳动",
+    "url": "https://jobs.bytedance.com/campus/",
+    "hosts": [
+      "job.bytedance.com"
+    ]
+  },
+  {
+    "key": "ali",
+    "company": "阿里巴巴",
+    "url": "https://campus-talent.alibaba.com/campus/index"
+  },
+  {
+    "key": "jd",
+    "company": "京东",
+    "url": "https://zhaopin.jd.com/web/job/trainee_job_info_list/5",
+    "hosts": [
+      "campus.jd.com"
+    ]
+  },
+  {
+    "key": "didi",
+    "company": "滴滴",
+    "url": "https://talent.didiglobal.com/campus/",
+    "hosts": [
+      "app.mokahr.com"
+    ]
+  },
+  {
+    "key": "mt",
+    "company": "美团",
+    "url": "https://zhaopin.meituan.com/web/home",
+    "hosts": [
+      "zhaopin.meituan.com"
+    ]
+  },
+  {
+    "key": "zuru",
+    "company": "ZURU",
+    "url": "https://www.zururecruit.cn/",
+    "hosts": [
+      "wecruit.hotjob.cn"
+    ]
+  },
+  {
+    "key": "sp",
+    "company": "虾皮",
+    "url": "https://careers.shopee.cn/"
+  },
+  {
+    "key": "honor",
+    "company": "荣耀",
+    "url": "https://www.honor.com/cn/career/",
+    "hosts": [
+      "career.honor.com"
+    ]
+  },
+  {
+    "key": "lenovo",
+    "company": "联想",
+    "url": "https://talent.lenovo.com.cn/"
+  },
+  {
+    "key": "mi",
+    "company": "小米",
+    "url": "https://hr.xiaomi.com/",
+    "hosts": [
+      "xiaomi.jobs.f.mioffice.cn"
+    ]
+  },
+  {
+    "key": "netease",
+    "company": "网易",
+    "url": "https://campus.163.com/",
+    "hosts": [
+      "hr.163.com",
+      "music.163.com"
+    ]
+  }
+]
